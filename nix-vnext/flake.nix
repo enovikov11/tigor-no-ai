@@ -46,7 +46,10 @@
                   secureBoot = {
                     enable = true;
                     autoGenerateKeys = true;
-                    autoEnrollKeys.enable = true;
+                    autoEnrollKeys = {
+                      enable = true;
+                      extraArgs = [ "--yes-this-might-brick-my-machine" ];
+                    };
                   };
                   extraInstallCommands = ''
                     ${pkgs.sbsigntool}/bin/sbverify \
