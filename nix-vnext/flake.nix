@@ -5,8 +5,8 @@
 
   outputs = { nixpkgs, ... }:
     let
-      luksName = "luks-REPLACE-ME";
-      espUUID = "REPLACE-ME";
+      luksName = "luks-fc14f083-8244-4f13-99f4-403b86821a1f";
+      espUUID = "23FE-AF77";
       sshKeys = [
         "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIMltMQTMSIcxPbZLNCxkAT/MWRqJo1IFOfH95OoscQbCAAAABHNzaDo= enovikov11@novikov.local"
       ];
@@ -215,3 +215,4 @@
       };
     };
 }
+
